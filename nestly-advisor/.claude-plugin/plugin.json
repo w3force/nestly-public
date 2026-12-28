@@ -15,7 +15,7 @@
     "financial-planning",
     "scenarios"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://nestlyadvisor.com/help",
   "supportUrl": "https://nestlyadvisor.com/contact",
   "privacyPolicyUrl": "https://nestlyadvisor.com/privacy",
