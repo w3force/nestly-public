@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nestly-advisor": {
+      "type": "http",
+      "url": "https://nestlyadvisor.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "nestly-advisor",
+  "version": "1.0.5",
+  "description": "Plan your retirement with Nestly: review your plan, compare options and save changes you confirm.",
+  "author": {
+    "name": "W3Force LLC",
+    "email": "support@w3force.net",
+    "url": "https://nestlyadvisor.com"
+  },
+  "homepage": "https://nestlyadvisor.com",
+  "repository": "https://github.com/w3force/nestly-public",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "retirement",
+    "financial-planning",
+    "scenarios"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://nestlyadvisor.com/help",
+  "supportUrl": "https://nestlyadvisor.com/contact",
+  "privacyPolicyUrl": "https://nestlyadvisor.com/privacy",
+  "termsOfServiceUrl": "https://nestlyadvisor.com/terms"
+}
